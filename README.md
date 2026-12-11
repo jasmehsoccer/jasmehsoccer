@@ -6,6 +6,7 @@ I design robot mechanisms and electronics and build simulations to test how robo
 
 | Project | My contribution |
 | --- | --- |
+| [Robotic arm CAD](https://github.com/jasmehsoccer/robotic-arm-cad) | Designed the robotic arm assembly in Onshape and published the STEP model. |
 | [Exoskeleton motor controller](https://github.com/jasmehsoccer/exoskeleton-motor-controller) | Designed a three-phase brushless motor controller with current sensing and CAN for an exoskeleton prototype. |
 | [Exoskeleton power distribution board](https://github.com/jasmehsoccer/exoskeleton-power-distribution-board) | Designed a custom power board with per-pack monitoring, precharge, and four fused actuator outputs. |
 | [Personalized exoskeleton control](https://github.com/jasmehsoccer/exoskeleton-rl-research) | Developed a simulation workflow for adapting hip and knee assistance to gait patterns. The repo documents the project and the software checks. |
